@@ -12,7 +12,7 @@
     <properties>
         <postgresql.version>42.7.15</postgresql.version>
         <c3p0.version>0.15.1</c3p0.version>
-        <flyway.db.version>13.14.0</flyway.db.version>
+        <flyway.db.version>13.15.0</flyway.db.version>
     </properties>
 
     <dependencies>
